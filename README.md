@@ -64,3 +64,5 @@ The dashboard enables stakeholders to monitor key business metrics and make data
 ## Project Outcome
 
 Built an end-to-end retail analytics solution that transforms transactional data into meaningful business insights, helping stakeholders monitor performance and identify growth opportunities.
+
+<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/63faa486-fab0-4f3b-b2c4-4539fe0c505f" />
